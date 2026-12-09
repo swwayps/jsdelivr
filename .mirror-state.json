@@ -1,55 +1,55 @@
 {
   "components": {
     "lumen": {
-      "asset_at": "2026-11-20T18:10:11Z",
-      "id": 772828279,
+      "asset_at": "2026-12-08T23:53:22Z",
+      "id": 852856595,
       "name": "lumen-linux.zip",
-      "path": "releases/lumen/v2.9/c22f2601cb3f60effc03a03d3539cead4f0d3cd2c77788290e86de909b4eb1eb/lumen-linux.zip",
+      "path": "releases/lumen/v3.0/3237c173fbf79d448d84c3021931b4020683d8445bfeddfdacfc15664b143a1b/lumen-linux.zip",
       "previous": [
         {
-          "path": "releases/lumen/v2.9/9365bb15b364f0da85003e72c91950dea63094c5cf66eb2983e870969543f69c/lumen-linux.zip",
-          "sha256": "9365bb15b364f0da85003e72c91950dea63094c5cf66eb2983e870969543f69c"
+          "path": "releases/lumen/v2.9/c22f2601cb3f60effc03a03d3539cead4f0d3cd2c77788290e86de909b4eb1eb/lumen-linux.zip",
+          "sha256": "c22f2601cb3f60effc03a03d3539cead4f0d3cd2c77788290e86de909b4eb1eb"
         }
       ],
       "repo": "swwayps/lumen",
-      "sha256": "c22f2601cb3f60effc03a03d3539cead4f0d3cd2c77788290e86de909b4eb1eb",
-      "size": 2834206,
-      "tag": "v2.9",
-      "updated_at": "2026-11-20T18:10:18Z"
+      "sha256": "3237c173fbf79d448d84c3021931b4020683d8445bfeddfdacfc15664b143a1b",
+      "size": 2913611,
+      "tag": "v3.0",
+      "updated_at": "2026-12-08T23:53:26Z"
     },
     "plugin": {
-      "asset_at": "2026-11-20T17:07:57Z",
-      "id": 772641216,
+      "asset_at": "2026-12-08T23:46:43Z",
+      "id": 852835578,
       "name": "luatools-linux.zip",
-      "path": "releases/plugin/v2.9/50f88a897804137af8248a5c0ec3cf89282431a56c43bf30e34b2103f260f270/luatools-linux.zip",
+      "path": "releases/plugin/v3.0/38668f6a7e2d471eaeb37257987fd2d056ea559cdbcc60aa8ef6f369a56c3179/luatools-linux.zip",
       "previous": [
         {
-          "path": "releases/plugin/v2.9/f4ddb67c66be66108834885634767cf69e7cf542aa7c121ea17f61d1fefc4dae/luatools-linux.zip",
-          "sha256": "f4ddb67c66be66108834885634767cf69e7cf542aa7c121ea17f61d1fefc4dae"
+          "path": "releases/plugin/v2.9/50f88a897804137af8248a5c0ec3cf89282431a56c43bf30e34b2103f260f270/luatools-linux.zip",
+          "sha256": "50f88a897804137af8248a5c0ec3cf89282431a56c43bf30e34b2103f260f270"
         }
       ],
       "repo": "swwayps/luatools-moon",
-      "sha256": "50f88a897804137af8248a5c0ec3cf89282431a56c43bf30e34b2103f260f270",
-      "size": 2053840,
-      "tag": "v2.9",
-      "updated_at": "2026-11-20T17:08:01Z"
+      "sha256": "38668f6a7e2d471eaeb37257987fd2d056ea559cdbcc60aa8ef6f369a56c3179",
+      "size": 2054607,
+      "tag": "v3.0",
+      "updated_at": "2026-12-08T23:46:46Z"
     },
     "slsteam-moon": {
-      "asset_at": "2026-11-20T17:07:27Z",
-      "id": 772639794,
-      "name": "slsteam-moon-linux-3.0-lumen.zip",
-      "path": "releases/slsteam-moon/v3.0/f65d3798576d9b21b5516ca1827a846b0b80227aa911470ee2a675b218ef707c/slsteam-moon-linux-3.0-lumen.zip",
+      "asset_at": "2026-12-08T23:46:16Z",
+      "id": 852834205,
+      "name": "slsteam-moon-linux-3.1-lumen.zip",
+      "path": "releases/slsteam-moon/v3.1/799521a4b77cffd9b2338e87e11cca4d841cfb2108c106e1235e2b526f154ad7/slsteam-moon-linux-3.1-lumen.zip",
       "previous": [
         {
-          "path": "releases/slsteam-moon/v2.9/c05d2328c9902673295cd76c2e299dc853ab760fd470d67d15377e5c10995c72/slsteam-moon-linux-2.9-lumen.zip",
-          "sha256": "c05d2328c9902673295cd76c2e299dc853ab760fd470d67d15377e5c10995c72"
+          "path": "releases/slsteam-moon/v3.0/f65d3798576d9b21b5516ca1827a846b0b80227aa911470ee2a675b218ef707c/slsteam-moon-linux-3.0-lumen.zip",
+          "sha256": "f65d3798576d9b21b5516ca1827a846b0b80227aa911470ee2a675b218ef707c"
         }
       ],
       "repo": "swwayps/slsteam-moon",
-      "sha256": "f65d3798576d9b21b5516ca1827a846b0b80227aa911470ee2a675b218ef707c",
-      "size": 6613223,
-      "tag": "v3.0",
-      "updated_at": "2026-11-20T17:07:34Z"
+      "sha256": "799521a4b77cffd9b2338e87e11cca4d841cfb2108c106e1235e2b526f154ad7",
+      "size": 6632455,
+      "tag": "v3.1",
+      "updated_at": "2026-12-08T23:46:23Z"
     }
   },
   "schema": 1
