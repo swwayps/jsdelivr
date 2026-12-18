@@ -1,16 +1,16 @@
 {
   "components": {
     "lumen": {
-      "asset_at": "2026-12-18T20:00:32Z",
-      "id": 902781814,
+      "asset_at": "2026-12-18T21:10:17Z",
+      "id": 903029467,
       "name": "lumen-linux.zip",
       "repo": "swwayps/lumen",
-      "sha256": "112fda5e26a9fcbfc91c3f999f6cd4c256ab2232ab08721cf7829230c7d8ab60",
-      "sha256_url": "https://cdn.jsdelivr.net/gh/swwayps/jsdelivr@d89077648ec9f8daebbda06bdd8cea3339456d1a/releases/lumen/v3.2/112fda5e26a9fcbfc91c3f999f6cd4c256ab2232ab08721cf7829230c7d8ab60/lumen-linux.zip.sha256",
-      "size": 2915695,
+      "sha256": "90722aab4289376ac4b08a181a19a45c6623d8e38fb67de212253fa692896cb2",
+      "sha256_url": "https://cdn.jsdelivr.net/gh/swwayps/jsdelivr@02209c97cd015ffbb9d24bab83cd985b4ec6d22e/releases/lumen/v3.2/90722aab4289376ac4b08a181a19a45c6623d8e38fb67de212253fa692896cb2/lumen-linux.zip.sha256",
+      "size": 2917056,
       "tag": "v3.2",
-      "updated_at": "2026-12-18T20:00:37Z",
-      "url": "https://cdn.jsdelivr.net/gh/swwayps/jsdelivr@d89077648ec9f8daebbda06bdd8cea3339456d1a/releases/lumen/v3.2/112fda5e26a9fcbfc91c3f999f6cd4c256ab2232ab08721cf7829230c7d8ab60/lumen-linux.zip"
+      "updated_at": "2026-12-18T21:10:21Z",
+      "url": "https://cdn.jsdelivr.net/gh/swwayps/jsdelivr@02209c97cd015ffbb9d24bab83cd985b4ec6d22e/releases/lumen/v3.2/90722aab4289376ac4b08a181a19a45c6623d8e38fb67de212253fa692896cb2/lumen-linux.zip"
     },
     "plugin": {
       "asset_at": "2026-12-18T19:02:29Z",
@@ -18,11 +18,11 @@
       "name": "luatools-linux.zip",
       "repo": "swwayps/luatools-moon",
       "sha256": "77334628dae2527ef9886ba1a835db379c5d8464a9ea77dcd9006d6beaf9be12",
-      "sha256_url": "https://cdn.jsdelivr.net/gh/swwayps/jsdelivr@d89077648ec9f8daebbda06bdd8cea3339456d1a/releases/plugin/v3.2/77334628dae2527ef9886ba1a835db379c5d8464a9ea77dcd9006d6beaf9be12/luatools-linux.zip.sha256",
+      "sha256_url": "https://cdn.jsdelivr.net/gh/swwayps/jsdelivr@02209c97cd015ffbb9d24bab83cd985b4ec6d22e/releases/plugin/v3.2/77334628dae2527ef9886ba1a835db379c5d8464a9ea77dcd9006d6beaf9be12/luatools-linux.zip.sha256",
       "size": 2054607,
       "tag": "v3.2",
       "updated_at": "2026-12-18T19:02:35Z",
-      "url": "https://cdn.jsdelivr.net/gh/swwayps/jsdelivr@d89077648ec9f8daebbda06bdd8cea3339456d1a/releases/plugin/v3.2/77334628dae2527ef9886ba1a835db379c5d8464a9ea77dcd9006d6beaf9be12/luatools-linux.zip"
+      "url": "https://cdn.jsdelivr.net/gh/swwayps/jsdelivr@02209c97cd015ffbb9d24bab83cd985b4ec6d22e/releases/plugin/v3.2/77334628dae2527ef9886ba1a835db379c5d8464a9ea77dcd9006d6beaf9be12/luatools-linux.zip"
     },
     "slsteam-moon": {
       "asset_at": "2026-12-18T19:02:01Z",
@@ -30,11 +30,11 @@
       "name": "slsteam-moon-linux-3.2-lumen.zip",
       "repo": "swwayps/slsteam-moon",
       "sha256": "563217deab228bc68b00f6f7f4512fdb50e35a881842d0955374272c3cd6253a",
-      "sha256_url": "https://cdn.jsdelivr.net/gh/swwayps/jsdelivr@d89077648ec9f8daebbda06bdd8cea3339456d1a/releases/slsteam-moon/v3.2/563217deab228bc68b00f6f7f4512fdb50e35a881842d0955374272c3cd6253a/slsteam-moon-linux-3.2-lumen.zip.sha256",
+      "sha256_url": "https://cdn.jsdelivr.net/gh/swwayps/jsdelivr@02209c97cd015ffbb9d24bab83cd985b4ec6d22e/releases/slsteam-moon/v3.2/563217deab228bc68b00f6f7f4512fdb50e35a881842d0955374272c3cd6253a/slsteam-moon-linux-3.2-lumen.zip.sha256",
       "size": 6657945,
       "tag": "v3.2",
       "updated_at": "2026-12-18T19:02:11Z",
-      "url": "https://cdn.jsdelivr.net/gh/swwayps/jsdelivr@d89077648ec9f8daebbda06bdd8cea3339456d1a/releases/slsteam-moon/v3.2/563217deab228bc68b00f6f7f4512fdb50e35a881842d0955374272c3cd6253a/slsteam-moon-linux-3.2-lumen.zip"
+      "url": "https://cdn.jsdelivr.net/gh/swwayps/jsdelivr@02209c97cd015ffbb9d24bab83cd985b4ec6d22e/releases/slsteam-moon/v3.2/563217deab228bc68b00f6f7f4512fdb50e35a881842d0955374272c3cd6253a/slsteam-moon-linux-3.2-lumen.zip"
     }
   },
   "schema": 1
