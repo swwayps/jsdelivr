@@ -1,21 +1,21 @@
 {
   "components": {
     "lumen": {
-      "asset_at": "2026-12-18T19:02:17Z",
-      "id": 902574769,
+      "asset_at": "2026-12-18T19:50:21Z",
+      "id": 902746818,
       "name": "lumen-linux.zip",
-      "path": "releases/lumen/v3.2/baaa5c0abc0b38cbe5ee0d1e3bca25b43ba042ec643d053b581b0e209d243dae/lumen-linux.zip",
+      "path": "releases/lumen/v3.2/0b821194b19f22cafab6a7ebac92c565c8b913956c37c60d751b45b75cb07463/lumen-linux.zip",
       "previous": [
         {
-          "path": "releases/lumen/v3.0/3237c173fbf79d448d84c3021931b4020683d8445bfeddfdacfc15664b143a1b/lumen-linux.zip",
-          "sha256": "3237c173fbf79d448d84c3021931b4020683d8445bfeddfdacfc15664b143a1b"
+          "path": "releases/lumen/v3.2/baaa5c0abc0b38cbe5ee0d1e3bca25b43ba042ec643d053b581b0e209d243dae/lumen-linux.zip",
+          "sha256": "baaa5c0abc0b38cbe5ee0d1e3bca25b43ba042ec643d053b581b0e209d243dae"
         }
       ],
       "repo": "swwayps/lumen",
-      "sha256": "baaa5c0abc0b38cbe5ee0d1e3bca25b43ba042ec643d053b581b0e209d243dae",
-      "size": 2914525,
+      "sha256": "0b821194b19f22cafab6a7ebac92c565c8b913956c37c60d751b45b75cb07463",
+      "size": 2915188,
       "tag": "v3.2",
-      "updated_at": "2026-12-18T19:02:21Z"
+      "updated_at": "2026-12-18T19:50:26Z"
     },
     "plugin": {
       "asset_at": "2026-12-18T19:02:29Z",
