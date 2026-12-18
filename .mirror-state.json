@@ -1,55 +1,55 @@
 {
   "components": {
     "lumen": {
-      "asset_at": "2026-12-08T23:53:22Z",
-      "id": 852856595,
+      "asset_at": "2026-12-18T19:02:17Z",
+      "id": 902574769,
       "name": "lumen-linux.zip",
-      "path": "releases/lumen/v3.0/3237c173fbf79d448d84c3021931b4020683d8445bfeddfdacfc15664b143a1b/lumen-linux.zip",
+      "path": "releases/lumen/v3.2/baaa5c0abc0b38cbe5ee0d1e3bca25b43ba042ec643d053b581b0e209d243dae/lumen-linux.zip",
       "previous": [
         {
-          "path": "releases/lumen/v2.9/c22f2601cb3f60effc03a03d3539cead4f0d3cd2c77788290e86de909b4eb1eb/lumen-linux.zip",
-          "sha256": "c22f2601cb3f60effc03a03d3539cead4f0d3cd2c77788290e86de909b4eb1eb"
+          "path": "releases/lumen/v3.0/3237c173fbf79d448d84c3021931b4020683d8445bfeddfdacfc15664b143a1b/lumen-linux.zip",
+          "sha256": "3237c173fbf79d448d84c3021931b4020683d8445bfeddfdacfc15664b143a1b"
         }
       ],
       "repo": "swwayps/lumen",
-      "sha256": "3237c173fbf79d448d84c3021931b4020683d8445bfeddfdacfc15664b143a1b",
-      "size": 2913611,
-      "tag": "v3.0",
-      "updated_at": "2026-12-08T23:53:26Z"
+      "sha256": "baaa5c0abc0b38cbe5ee0d1e3bca25b43ba042ec643d053b581b0e209d243dae",
+      "size": 2914525,
+      "tag": "v3.2",
+      "updated_at": "2026-12-18T19:02:21Z"
     },
     "plugin": {
-      "asset_at": "2026-12-08T23:46:43Z",
-      "id": 852835578,
+      "asset_at": "2026-12-18T19:02:29Z",
+      "id": 902575447,
       "name": "luatools-linux.zip",
-      "path": "releases/plugin/v3.0/38668f6a7e2d471eaeb37257987fd2d056ea559cdbcc60aa8ef6f369a56c3179/luatools-linux.zip",
+      "path": "releases/plugin/v3.2/77334628dae2527ef9886ba1a835db379c5d8464a9ea77dcd9006d6beaf9be12/luatools-linux.zip",
       "previous": [
         {
-          "path": "releases/plugin/v2.9/50f88a897804137af8248a5c0ec3cf89282431a56c43bf30e34b2103f260f270/luatools-linux.zip",
-          "sha256": "50f88a897804137af8248a5c0ec3cf89282431a56c43bf30e34b2103f260f270"
+          "path": "releases/plugin/v3.0/38668f6a7e2d471eaeb37257987fd2d056ea559cdbcc60aa8ef6f369a56c3179/luatools-linux.zip",
+          "sha256": "38668f6a7e2d471eaeb37257987fd2d056ea559cdbcc60aa8ef6f369a56c3179"
         }
       ],
       "repo": "swwayps/luatools-moon",
-      "sha256": "38668f6a7e2d471eaeb37257987fd2d056ea559cdbcc60aa8ef6f369a56c3179",
+      "sha256": "77334628dae2527ef9886ba1a835db379c5d8464a9ea77dcd9006d6beaf9be12",
       "size": 2054607,
-      "tag": "v3.0",
-      "updated_at": "2026-12-08T23:46:46Z"
+      "tag": "v3.2",
+      "updated_at": "2026-12-18T19:02:35Z"
     },
     "slsteam-moon": {
-      "asset_at": "2026-12-08T23:46:16Z",
-      "id": 852834205,
-      "name": "slsteam-moon-linux-3.1-lumen.zip",
-      "path": "releases/slsteam-moon/v3.1/799521a4b77cffd9b2338e87e11cca4d841cfb2108c106e1235e2b526f154ad7/slsteam-moon-linux-3.1-lumen.zip",
+      "asset_at": "2026-12-18T19:02:01Z",
+      "id": 902573791,
+      "name": "slsteam-moon-linux-3.2-lumen.zip",
+      "path": "releases/slsteam-moon/v3.2/563217deab228bc68b00f6f7f4512fdb50e35a881842d0955374272c3cd6253a/slsteam-moon-linux-3.2-lumen.zip",
       "previous": [
         {
-          "path": "releases/slsteam-moon/v3.0/f65d3798576d9b21b5516ca1827a846b0b80227aa911470ee2a675b218ef707c/slsteam-moon-linux-3.0-lumen.zip",
-          "sha256": "f65d3798576d9b21b5516ca1827a846b0b80227aa911470ee2a675b218ef707c"
+          "path": "releases/slsteam-moon/v3.1/799521a4b77cffd9b2338e87e11cca4d841cfb2108c106e1235e2b526f154ad7/slsteam-moon-linux-3.1-lumen.zip",
+          "sha256": "799521a4b77cffd9b2338e87e11cca4d841cfb2108c106e1235e2b526f154ad7"
         }
       ],
       "repo": "swwayps/slsteam-moon",
-      "sha256": "799521a4b77cffd9b2338e87e11cca4d841cfb2108c106e1235e2b526f154ad7",
-      "size": 6632455,
-      "tag": "v3.1",
-      "updated_at": "2026-12-08T23:46:23Z"
+      "sha256": "563217deab228bc68b00f6f7f4512fdb50e35a881842d0955374272c3cd6253a",
+      "size": 6657945,
+      "tag": "v3.2",
+      "updated_at": "2026-12-18T19:02:11Z"
     }
   },
   "schema": 1
