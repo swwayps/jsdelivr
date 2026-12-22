@@ -1,38 +1,38 @@
 {
   "components": {
     "lumen": {
-      "asset_at": "2026-12-18T21:10:17Z",
-      "id": 903029467,
+      "asset_at": "2026-12-22T19:49:32Z",
+      "id": 923600330,
       "name": "lumen-linux.zip",
-      "path": "releases/lumen/v3.2/90722aab4289376ac4b08a181a19a45c6623d8e38fb67de212253fa692896cb2/lumen-linux.zip",
+      "path": "releases/lumen/v3.2/0c2b5532163466b7b1e9e23dad53e87fc8d2361170399ffa278b26b30860e330/lumen-linux.zip",
       "previous": [
         {
-          "path": "releases/lumen/v3.2/112fda5e26a9fcbfc91c3f999f6cd4c256ab2232ab08721cf7829230c7d8ab60/lumen-linux.zip",
-          "sha256": "112fda5e26a9fcbfc91c3f999f6cd4c256ab2232ab08721cf7829230c7d8ab60"
+          "path": "releases/lumen/v3.2/90722aab4289376ac4b08a181a19a45c6623d8e38fb67de212253fa692896cb2/lumen-linux.zip",
+          "sha256": "90722aab4289376ac4b08a181a19a45c6623d8e38fb67de212253fa692896cb2"
         }
       ],
       "repo": "swwayps/lumen",
-      "sha256": "90722aab4289376ac4b08a181a19a45c6623d8e38fb67de212253fa692896cb2",
-      "size": 2917056,
+      "sha256": "0c2b5532163466b7b1e9e23dad53e87fc8d2361170399ffa278b26b30860e330",
+      "size": 2917663,
       "tag": "v3.2",
-      "updated_at": "2026-12-18T21:10:21Z"
+      "updated_at": "2026-12-22T19:49:36Z"
     },
     "plugin": {
-      "asset_at": "2026-12-18T19:02:29Z",
-      "id": 902575447,
+      "asset_at": "2026-12-22T19:49:46Z",
+      "id": 923601422,
       "name": "luatools-linux.zip",
-      "path": "releases/plugin/v3.2/77334628dae2527ef9886ba1a835db379c5d8464a9ea77dcd9006d6beaf9be12/luatools-linux.zip",
+      "path": "releases/plugin/v3.2/7c0e96626dd9da07bc16aee78ba4d06ed5f0a1762bfed482a503a4326ed3f5e4/luatools-linux.zip",
       "previous": [
         {
-          "path": "releases/plugin/v3.0/38668f6a7e2d471eaeb37257987fd2d056ea559cdbcc60aa8ef6f369a56c3179/luatools-linux.zip",
-          "sha256": "38668f6a7e2d471eaeb37257987fd2d056ea559cdbcc60aa8ef6f369a56c3179"
+          "path": "releases/plugin/v3.2/77334628dae2527ef9886ba1a835db379c5d8464a9ea77dcd9006d6beaf9be12/luatools-linux.zip",
+          "sha256": "77334628dae2527ef9886ba1a835db379c5d8464a9ea77dcd9006d6beaf9be12"
         }
       ],
       "repo": "swwayps/luatools-moon",
-      "sha256": "77334628dae2527ef9886ba1a835db379c5d8464a9ea77dcd9006d6beaf9be12",
-      "size": 2054607,
+      "sha256": "7c0e96626dd9da07bc16aee78ba4d06ed5f0a1762bfed482a503a4326ed3f5e4",
+      "size": 2053856,
       "tag": "v3.2",
-      "updated_at": "2026-12-18T19:02:35Z"
+      "updated_at": "2026-12-22T19:49:49Z"
     },
     "slsteam-moon": {
       "asset_at": "2026-12-22T04:02:38Z",
