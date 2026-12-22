@@ -35,21 +35,21 @@
       "updated_at": "2026-12-18T19:02:35Z"
     },
     "slsteam-moon": {
-      "asset_at": "2026-12-18T19:02:01Z",
-      "id": 902573791,
+      "asset_at": "2026-12-22T04:02:38Z",
+      "id": 919442497,
       "name": "slsteam-moon-linux-3.2-lumen.zip",
-      "path": "releases/slsteam-moon/v3.2/563217deab228bc68b00f6f7f4512fdb50e35a881842d0955374272c3cd6253a/slsteam-moon-linux-3.2-lumen.zip",
+      "path": "releases/slsteam-moon/v3.2/b07cf9943bcd13f764eeeeac52e313acda9637b11df0fda0c8142a9118886339/slsteam-moon-linux-3.2-lumen.zip",
       "previous": [
         {
-          "path": "releases/slsteam-moon/v3.1/799521a4b77cffd9b2338e87e11cca4d841cfb2108c106e1235e2b526f154ad7/slsteam-moon-linux-3.1-lumen.zip",
-          "sha256": "799521a4b77cffd9b2338e87e11cca4d841cfb2108c106e1235e2b526f154ad7"
+          "path": "releases/slsteam-moon/v3.2/563217deab228bc68b00f6f7f4512fdb50e35a881842d0955374272c3cd6253a/slsteam-moon-linux-3.2-lumen.zip",
+          "sha256": "563217deab228bc68b00f6f7f4512fdb50e35a881842d0955374272c3cd6253a"
         }
       ],
       "repo": "swwayps/slsteam-moon",
-      "sha256": "563217deab228bc68b00f6f7f4512fdb50e35a881842d0955374272c3cd6253a",
-      "size": 6657945,
+      "sha256": "b07cf9943bcd13f764eeeeac52e313acda9637b11df0fda0c8142a9118886339",
+      "size": 6660840,
       "tag": "v3.2",
-      "updated_at": "2026-12-18T19:02:11Z"
+      "updated_at": "2026-12-22T04:02:45Z"
     }
   },
   "schema": 1
